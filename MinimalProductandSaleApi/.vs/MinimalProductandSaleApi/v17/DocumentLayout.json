@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\HomeWork\\MinimalProductandSaleApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5744D254-BB67-46D4-B9B5-93A331032A85}|MinimalProductandSaleApi\\MinimalProductandSaleApi.csproj|f:\\homework\\minimalproductandsaleapi\\minimalproductandsaleapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5744D254-BB67-46D4-B9B5-93A331032A85}|MinimalProductandSaleApi\\MinimalProductandSaleApi.csproj|solutionrelative:minimalproductandsaleapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5744D254-BB67-46D4-B9B5-93A331032A85}|MinimalProductandSaleApi\\MinimalProductandSaleApi.csproj|f:\\homework\\minimalproductandsaleapi\\minimalproductandsaleapi\\dto\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5744D254-BB67-46D4-B9B5-93A331032A85}|MinimalProductandSaleApi\\MinimalProductandSaleApi.csproj|solutionrelative:minimalproductandsaleapi\\dto\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductDTO.cs",
+              "DocumentMoniker": "F:\\HomeWork\\MinimalProductandSaleApi\\MinimalProductandSaleApi\\DTO\\ProductDTO.cs",
+              "RelativeDocumentMoniker": "MinimalProductandSaleApi\\DTO\\ProductDTO.cs",
+              "ToolTip": "F:\\HomeWork\\MinimalProductandSaleApi\\MinimalProductandSaleApi\\DTO\\ProductDTO.cs",
+              "RelativeToolTip": "MinimalProductandSaleApi\\DTO\\ProductDTO.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T13:35:59.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\HomeWork\\MinimalProductandSaleApi\\MinimalProductandSaleApi\\Program.cs",
+              "RelativeDocumentMoniker": "MinimalProductandSaleApi\\Program.cs",
+              "ToolTip": "F:\\HomeWork\\MinimalProductandSaleApi\\MinimalProductandSaleApi\\Program.cs",
+              "RelativeToolTip": "MinimalProductandSaleApi\\Program.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAAAJoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T13:22:05.881Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
