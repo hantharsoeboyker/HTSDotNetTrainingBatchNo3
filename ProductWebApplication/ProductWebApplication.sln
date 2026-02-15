@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductWebApplication", "ProductWebApplication\ProductWebApplication.csproj", "{56B90DD4-C3DF-403F-93AE-1E4101CBF786}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductDatabase", "ProductDatabase\ProductDatabase.csproj", "{A9BC72C9-C152-F347-99DC-A43D8D3811AF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{56B90DD4-C3DF-403F-93AE-1E4101CBF786}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{56B90DD4-C3DF-403F-93AE-1E4101CBF786}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{56B90DD4-C3DF-403F-93AE-1E4101CBF786}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{56B90DD4-C3DF-403F-93AE-1E4101CBF786}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A9BC72C9-C152-F347-99DC-A43D8D3811AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A9BC72C9-C152-F347-99DC-A43D8D3811AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A9BC72C9-C152-F347-99DC-A43D8D3811AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A9BC72C9-C152-F347-99DC-A43D8D3811AF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9A9C9F21-9B35-4388-B989-3608ECE6A5BE}
+	EndGlobalSection
+EndGlobal

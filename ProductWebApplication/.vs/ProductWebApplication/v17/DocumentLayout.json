@@ -1,0 +1,108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\HomeWork\\ProductWebApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{56B90DD4-C3DF-403F-93AE-1E4101CBF786}|ProductWebApplication\\ProductWebApplication.csproj|f:\\homework\\productwebapplication\\productwebapplication\\controllers\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56B90DD4-C3DF-403F-93AE-1E4101CBF786}|ProductWebApplication\\ProductWebApplication.csproj|solutionrelative:productwebapplication\\controllers\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56B90DD4-C3DF-403F-93AE-1E4101CBF786}|ProductWebApplication\\ProductWebApplication.csproj|f:\\homework\\productwebapplication\\productwebapplication\\controllers\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56B90DD4-C3DF-403F-93AE-1E4101CBF786}|ProductWebApplication\\ProductWebApplication.csproj|solutionrelative:productwebapplication\\controllers\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56B90DD4-C3DF-403F-93AE-1E4101CBF786}|ProductWebApplication\\ProductWebApplication.csproj|f:\\homework\\productwebapplication\\productwebapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56B90DD4-C3DF-403F-93AE-1E4101CBF786}|ProductWebApplication\\ProductWebApplication.csproj|solutionrelative:productwebapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56B90DD4-C3DF-403F-93AE-1E4101CBF786}|ProductWebApplication\\ProductWebApplication.csproj|f:\\homework\\productwebapplication\\productwebapplication\\dto\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56B90DD4-C3DF-403F-93AE-1E4101CBF786}|ProductWebApplication\\ProductWebApplication.csproj|solutionrelative:productwebapplication\\dto\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56B90DD4-C3DF-403F-93AE-1E4101CBF786}|ProductWebApplication\\ProductWebApplication.csproj|f:\\homework\\productwebapplication\\productwebapplication\\dto\\salerequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56B90DD4-C3DF-403F-93AE-1E4101CBF786}|ProductWebApplication\\ProductWebApplication.csproj|solutionrelative:productwebapplication\\dto\\salerequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\HomeWork\\ProductWebApplication\\ProductWebApplication\\Program.cs",
+              "RelativeDocumentMoniker": "ProductWebApplication\\Program.cs",
+              "ToolTip": "F:\\HomeWork\\ProductWebApplication\\ProductWebApplication\\Program.cs",
+              "RelativeToolTip": "ProductWebApplication\\Program.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAIwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T14:30:28.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SaleRequestDTO.cs",
+              "DocumentMoniker": "F:\\HomeWork\\ProductWebApplication\\ProductWebApplication\\DTO\\SaleRequestDTO.cs",
+              "RelativeDocumentMoniker": "ProductWebApplication\\DTO\\SaleRequestDTO.cs",
+              "ToolTip": "F:\\HomeWork\\ProductWebApplication\\ProductWebApplication\\DTO\\SaleRequestDTO.cs",
+              "RelativeToolTip": "ProductWebApplication\\DTO\\SaleRequestDTO.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T08:41:31.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Sale.cs",
+              "DocumentMoniker": "F:\\HomeWork\\ProductWebApplication\\ProductWebApplication\\Controllers\\Sale.cs",
+              "RelativeDocumentMoniker": "ProductWebApplication\\Controllers\\Sale.cs",
+              "ToolTip": "F:\\HomeWork\\ProductWebApplication\\ProductWebApplication\\Controllers\\Sale.cs",
+              "RelativeToolTip": "ProductWebApplication\\Controllers\\Sale.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T08:30:48.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "F:\\HomeWork\\ProductWebApplication\\ProductWebApplication\\DTO\\Product.cs",
+              "RelativeDocumentMoniker": "ProductWebApplication\\DTO\\Product.cs",
+              "ToolTip": "F:\\HomeWork\\ProductWebApplication\\ProductWebApplication\\DTO\\Product.cs",
+              "RelativeToolTip": "ProductWebApplication\\DTO\\Product.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAxwB0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T15:51:16.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Product.cs",
+              "DocumentMoniker": "F:\\HomeWork\\ProductWebApplication\\ProductWebApplication\\Controllers\\Product.cs",
+              "RelativeDocumentMoniker": "ProductWebApplication\\Controllers\\Product.cs",
+              "ToolTip": "F:\\HomeWork\\ProductWebApplication\\ProductWebApplication\\Controllers\\Product.cs",
+              "RelativeToolTip": "ProductWebApplication\\Controllers\\Product.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T15:33:59.138Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
