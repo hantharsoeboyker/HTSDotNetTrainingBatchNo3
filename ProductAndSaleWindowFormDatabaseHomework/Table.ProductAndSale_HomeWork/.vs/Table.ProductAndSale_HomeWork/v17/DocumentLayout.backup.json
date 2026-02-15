@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\HomeWork\\Table.ProductAndSale_HomeWork\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C88EF11F-893C-4FCF-AC1F-1842BF783293}|ProductAndSaleDataBaseFirst\\ProductAndSaleDataBaseFirst.csproj|f:\\homework\\table.productandsale_homework\\productandsaledatabasefirst\\saledatabasefirsrservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C88EF11F-893C-4FCF-AC1F-1842BF783293}|ProductAndSaleDataBaseFirst\\ProductAndSaleDataBaseFirst.csproj|solutionrelative:productandsaledatabasefirst\\saledatabasefirsrservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C88EF11F-893C-4FCF-AC1F-1842BF783293}|ProductAndSaleDataBaseFirst\\ProductAndSaleDataBaseFirst.csproj|f:\\homework\\table.productandsale_homework\\productandsaledatabasefirst\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C88EF11F-893C-4FCF-AC1F-1842BF783293}|ProductAndSaleDataBaseFirst\\ProductAndSaleDataBaseFirst.csproj|solutionrelative:productandsaledatabasefirst\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB1F6406-5865-4418-ACD9-B476A660D4C4}|ProductDatabase\\ProductDatabase.csproj|f:\\homework\\table.productandsale_homework\\productdatabase\\homeworkdbcontextmodels\\tblsale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB1F6406-5865-4418-ACD9-B476A660D4C4}|ProductDatabase\\ProductDatabase.csproj|solutionrelative:productdatabase\\homeworkdbcontextmodels\\tblsale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C88EF11F-893C-4FCF-AC1F-1842BF783293}|ProductAndSaleDataBaseFirst\\ProductAndSaleDataBaseFirst.csproj|f:\\homework\\table.productandsale_homework\\productandsaledatabasefirst\\productdatabasefirstservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C88EF11F-893C-4FCF-AC1F-1842BF783293}|ProductAndSaleDataBaseFirst\\ProductAndSaleDataBaseFirst.csproj|solutionrelative:productandsaledatabasefirst\\productdatabasefirstservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TblSale.cs",
+              "DocumentMoniker": "F:\\HomeWork\\Table.ProductAndSale_HomeWork\\ProductDatabase\\HomeWorkDbContextModels\\TblSale.cs",
+              "RelativeDocumentMoniker": "ProductDatabase\\HomeWorkDbContextModels\\TblSale.cs",
+              "ToolTip": "F:\\HomeWork\\Table.ProductAndSale_HomeWork\\ProductDatabase\\HomeWorkDbContextModels\\TblSale.cs",
+              "RelativeToolTip": "ProductDatabase\\HomeWorkDbContextModels\\TblSale.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T04:00:37.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\HomeWork\\Table.ProductAndSale_HomeWork\\ProductAndSaleDataBaseFirst\\Program.cs",
+              "RelativeDocumentMoniker": "ProductAndSaleDataBaseFirst\\Program.cs",
+              "ToolTip": "F:\\HomeWork\\Table.ProductAndSale_HomeWork\\ProductAndSaleDataBaseFirst\\Program.cs",
+              "RelativeToolTip": "ProductAndSaleDataBaseFirst\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T15:42:09.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SaleDataBaseFirsrService.cs",
+              "DocumentMoniker": "F:\\HomeWork\\Table.ProductAndSale_HomeWork\\ProductAndSaleDataBaseFirst\\SaleDataBaseFirsrService.cs",
+              "RelativeDocumentMoniker": "ProductAndSaleDataBaseFirst\\SaleDataBaseFirsrService.cs",
+              "ToolTip": "F:\\HomeWork\\Table.ProductAndSale_HomeWork\\ProductAndSaleDataBaseFirst\\SaleDataBaseFirsrService.cs",
+              "RelativeToolTip": "ProductAndSaleDataBaseFirst\\SaleDataBaseFirsrService.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAAC0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T15:34:04.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductDataBaseFirstService.cs",
+              "DocumentMoniker": "F:\\HomeWork\\Table.ProductAndSale_HomeWork\\ProductAndSaleDataBaseFirst\\ProductDataBaseFirstService.cs",
+              "RelativeDocumentMoniker": "ProductAndSaleDataBaseFirst\\ProductDataBaseFirstService.cs",
+              "ToolTip": "F:\\HomeWork\\Table.ProductAndSale_HomeWork\\ProductAndSaleDataBaseFirst\\ProductDataBaseFirstService.cs",
+              "RelativeToolTip": "ProductAndSaleDataBaseFirst\\ProductDataBaseFirstService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T13:25:54.808Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
